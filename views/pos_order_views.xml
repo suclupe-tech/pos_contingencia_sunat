@@ -1,0 +1,16 @@
+<odoo>
+    <record id="view_pos_order_form_contingencia_sunat" model="ir.ui.view">
+        <field name="name">pos.order.form.contingencia.sunat</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_pos_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Contingencia SUNAT">
+                    <field name="es_contingencia_sunat" readonly="1"/>
+                    <field name="fecha_real_contingencia" readonly="1"/>
+                    <field name="motivo_contingencia" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
